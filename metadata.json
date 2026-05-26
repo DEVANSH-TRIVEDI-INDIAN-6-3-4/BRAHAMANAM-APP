@@ -1,0 +1,6 @@
+{
+  "name": "Brahmanam",
+  "description": "A religious, knowledge-based app exclusively for the Brahmin community, offering Vedic wisdom, AI-guided spiritual insights, leader directories, campaigns, and community engagement.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
